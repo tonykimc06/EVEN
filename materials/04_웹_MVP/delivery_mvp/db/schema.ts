@@ -1,0 +1,2 @@
+import { index, integer, sqliteTable, text } from "drizzle-orm/sqlite-core";
+export const funnelEvents = sqliteTable("funnel_events", { id: integer("id").primaryKey({ autoIncrement: true }), userId: text("user_id").notNull(), eventName: text("event_name").notNull(), source: text("source").notNull().default("direct"), payload: text("payload"), createdAt: text("created_at").notNull().default("(datetime('now'))") }, (table) => [index("idx_funnel_events_date_name").on(table.createdAt, table.eventName), index("idx_funnel_events_source").on(table.source)]);

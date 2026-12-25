@@ -12,6 +12,12 @@ K-푸드테크 버전에서는 질환별로 식사를 관리하는 고령층에 
 
 제2형 당뇨병, 비만, 이상지질혈증, 고혈압을 고려해 공통 메뉴 30종을 조합하고 배식 안내부터 맞춤 배송까지 확장하는 기획을 담았다. 투자 3등상은 초기 창업캠프에서 받은 상이다.
 
+## 프로젝트 파일
+
+- [활동 자료](materials/)　[01_Ignition](materials/01_Ignition) · [02_사업기획](materials/02_%EC%82%AC%EC%97%85%EA%B8%B0%ED%9A%8D) · [03_디자인](materials/03_%EB%94%94%EC%9E%90%EC%9D%B8) · [04_웹_MVP](materials/04_%EC%9B%B9_MVP) · [06_발표자료](materials/06_%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C)
+- [소스 코드](source/)　[K-foodtech](source/K-foodtech)
+- [대용량 발표 자료 · 의료용으로 확장한 K-푸드테크 발표본 포함](https://github.com/tonykimc06/EVEN/releases/tag/archive-01)
+
 ---
 
 [김지후 · 전체 프로젝트](https://github.com/tonykimc06)

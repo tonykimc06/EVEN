@@ -1,0 +1,23 @@
+@media(max-width:699px){
+  .shell{min-height:100svh;overflow:visible}
+  .topbar{height:50px;padding:0 18px}.brand{font-size:21px}.beta,.step{font-size:9px}
+  .panel{padding:16px 18px 24px}.panel>h1,.meal-panel>h1{font-size:27px;line-height:1.14;margin:6px 0 8px;letter-spacing:-1.5px}
+  .eyebrow{font-size:10px;margin:0}.muted{font-size:12px;margin:7px 0 12px}.meal-panel{padding-top:12px}
+  .preset-row{margin:12px 0 8px}.preset-row button{padding:8px 4px}
+  .live-total{padding:12px 14px;border-radius:14px;margin-bottom:7px}.live-total b{font-size:20px}.live-total>div{gap:3px}
+  .mini-bars{padding:7px 13px;margin-bottom:10px}.mini-bars p{margin:5px 0 3px}
+  .search{border-radius:11px}.search input{padding:12px 7px;font-size:13px}.search-results button{padding:9px 11px}
+  .field-title{font-size:10px;margin:12px 0 7px}.chips{gap:5px}.chips button{padding:7px 10px;font-size:10px}
+  .selected{margin:12px 0}.selected>p{margin:0 0 5px}.food-row{padding:7px 0;font-size:11px}.food-row small{font-size:9px}
+  .empty{padding:13px;font-size:10px}.price-peek{padding:9px 12px;margin:9px 0}.price-peek b{font-size:17px}
+  .primary{padding:14px 16px;border-radius:12px;font-size:14px}.fine{font-size:8px;margin:7px 0}
+  .score{padding:12px 14px;margin-top:12px;border-radius:14px}.score b{font-size:20px}.score>strong{padding:11px 7px;font-size:13px}
+  .bars{padding:9px 14px;margin:7px 0}.bars p{margin:7px 0}.remaining{padding:14px 16px;border-radius:15px}.remaining>b{font-size:27px}.remaining>div{margin-top:10px}
+  .recommend-head{margin:18px 0 7px}.recommend-head h2{font-size:18px}.recommend{padding:12px;border-radius:17px}
+  .dish{height:90px;font-size:34px;border-radius:12px}.dish small{font-size:9px}.dish strong{font-size:13px}
+  .recommend ul{display:grid;grid-template-columns:1fr 1fr;margin:6px 0;padding:0}.recommend li{padding:6px;font-size:10px}
+  .dinner-nutri{padding:8px;font-size:9px}.reason{padding:8px;margin:7px 0}.reason p{font-size:9px}.price{margin:10px 2px 7px}.price b{font-size:19px}.recommend .secondary{padding:10px}
+  .thanks{margin:18px auto 10px;width:48px;height:48px;font-size:21px}.waitlist{padding:15px;margin:12px 0;border-radius:16px}
+  .waitlist h2{font-size:20px;margin:5px 0 13px}.insta-form>p{margin:4px 0 8px}.insta-form input{padding:12px 7px}.insta-form>div{margin-bottom:9px}
+  .secondary{padding:11px}.feedback-done{padding:18px;margin:12px 0}
+}
